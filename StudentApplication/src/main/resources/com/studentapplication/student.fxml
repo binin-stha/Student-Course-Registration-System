@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" styleClass="dashboard" stylesheets="@../../css/style.css" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.studentapplication.controller.StudentController">
+   <left>
+      <VBox prefHeight="600.0" prefWidth="200.0" styleClass="sidebar" BorderPane.alignment="CENTER">
+         <children>
+            <Label text="Student Dashboard" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets bottom="5.0" left="20.0" top="20.0" />
+               </VBox.margin>
+            </Label>
+            <Label fx:id="studentNameLabel" text="Student Name" textFill="WHITE">
+               <VBox.margin>
+                  <Insets left="20.0" />
+               </VBox.margin>
+            </Label>
+            <Label fx:id="studentIdLabel" text="Student ID" textFill="WHITE">
+               <VBox.margin>
+                  <Insets bottom="20.0" left="20.0" />
+               </VBox.margin>
+            </Label>
+            <Button mnemonicParsing="false" onAction="#handleLogoutAction" prefHeight="40.0" prefWidth="200.0" styleClass="sidebar-button" text="Logout" />
+         </children>
+      </VBox>
+   </left>
+   <center>
+      <TabPane prefHeight="200.0" prefWidth="200.0" tabClosingPolicy="UNAVAILABLE" BorderPane.alignment="CENTER">
+        <tabs>
+          <Tab text="Profile">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <VBox layoutX="10.0" layoutY="10.0" prefHeight="510.0" prefWidth="580.0" spacing="15.0">
+                           <children>
+                              <Label styleClass="form-title" text="Student Profile">
+                                 <font>
+                                    <Font size="18.0" />
+                                 </font>
+                              </Label>
+                              <VBox spacing="10.0">
+                                 <children>
+                                    <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                       <children>
+                                          <Label prefWidth="100.0" text="Username:" />
+                                          <TextField fx:id="usernameField" prefHeight="25.0" prefWidth="200.0" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                       <children>
+                                          <Label prefWidth="100.0" text="Password:" />
+                                          <TextField fx:id="passwordField" prefHeight="25.0" prefWidth="200.0" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                       <children>
+                                          <Label prefWidth="100.0" text="Student ID:" />
+                                          <TextField fx:id="profileStudentIdField" prefHeight="25.0" prefWidth="200.0" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                       <children>
+                                          <Label prefWidth="100.0" text="Name:" />
+                                          <TextField fx:id="nameField" prefHeight="25.0" prefWidth="200.0" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                       <children>
+                                          <Label prefWidth="100.0" text="Email:" />
+                                          <TextField fx:id="emailField" prefHeight="25.0" prefWidth="200.0" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                       <children>
+                                          <Label prefWidth="100.0" text="Program:" />
+                                          <TextField fx:id="programField" prefHeight="25.0" prefWidth="200.0" />
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="CENTER_LEFT" spacing="10.0">
+                                       <children>
+                                          <Label prefWidth="100.0" text="Semester:" />
+                                          <TextField fx:id="semesterField" prefHeight="25.0" prefWidth="200.0" />
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                              <HBox alignment="CENTER_RIGHT" spacing="15.0">
+                                 <children>
+                                    <Button mnemonicParsing="false" onAction="#handleSaveProfileAction" prefHeight="35.0" prefWidth="100.0" styleClass="form-button" text="Save" />
+                                    <Button mnemonicParsing="false" onAction="#handleEditProfileAction" prefHeight="35.0" prefWidth="100.0" styleClass="form-button" text="Edit" />
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+          <Tab text="Available Courses">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <VBox layoutX="10.0" layoutY="10.0" prefHeight="510.0" prefWidth="580.0" spacing="15.0">
+                           <children>
+                              <Label styleClass="form-title" text="Available Courses">
+                                 <font>
+                                    <Font size="18.0" />
+                                 </font>
+                              </Label>
+                              <TableView fx:id="availableCoursesTable" prefHeight="350.0" prefWidth="580.0">
+                                <columns>
+                                  <TableColumn fx:id="availableCodeColumn" prefWidth="75.0" text="Code" />
+                                  <TableColumn fx:id="availableNameColumn" prefWidth="120.0" text="Name" />
+                                    <TableColumn fx:id="availableDescriptionColumn" prefWidth="180.0" text="Description" />
+                                    <TableColumn fx:id="availableCapacityColumn" prefWidth="70.0" text="Capacity" />
+                                    <TableColumn fx:id="availableEnrolledColumn" prefWidth="90.0" text="Enrolled" />
+                                </columns>
+                              </TableView>
+                              <HBox alignment="CENTER_RIGHT" prefHeight="40.0" prefWidth="580.0">
+                                 <children>
+                                    <Button mnemonicParsing="false" onAction="#handleRegisterCourseAction" prefHeight="35.0" prefWidth="140.0" styleClass="form-button" text="Register Course" />
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+          <Tab text="My Courses">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0">
+                     <children>
+                        <VBox layoutX="10.0" layoutY="10.0" prefHeight="510.0" prefWidth="580.0" spacing="15.0">
+                           <children>
+                              <Label styleClass="form-title" text="Registered Courses">
+                                 <font>
+                                    <Font size="18.0" />
+                                 </font>
+                              </Label>
+                              <TableView fx:id="registeredCoursesTable" prefHeight="350.0" prefWidth="580.0">
+                                <columns>
+                                  <TableColumn fx:id="registeredCodeColumn" prefWidth="75.0" text="Code" />
+                                  <TableColumn fx:id="registeredNameColumn" prefWidth="120.0" text="Name" />
+                                    <TableColumn fx:id="registeredDescriptionColumn" prefWidth="180.0" text="Description" />
+                                    <TableColumn fx:id="registeredCapacityColumn" prefWidth="70.0" text="Capacity" />
+                                    <TableColumn fx:id="registeredEnrolledColumn" prefWidth="90.0" text="Enrolled" />
+                                </columns>
+                              </TableView>
+                              <HBox alignment="CENTER_RIGHT" prefHeight="40.0" prefWidth="580.0">
+                                 <children>
+                                    <Button mnemonicParsing="false" onAction="#handleDropCourseAction" prefHeight="35.0" prefWidth="140.0" styleClass="form-button" text="Drop Course" />
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+        </tabs>
+      </TabPane>
+   </center>
+</BorderPane>

@@ -1,0 +1,2 @@
+Sachet_007,sachet@123,222222,Sachet Ghimire,sachet@gmail.com,BCS,8,ITS66604
+Binin_007,binin@123,111111,Binin Shrestha,binin@gmail.com,BCS,8,ITS66704,ITS64304

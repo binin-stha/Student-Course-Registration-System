@@ -1,0 +1,58 @@
+JavaFX Application Development Assignment
+Assignment Title: JavaFX GUI Application Development
+Submission Format:
+• .zip file containing the source code and screenshots
+• PDF report (5–7 pages) with implementation explanation
+• Submit via the assignment portal + print copy submission to the concerned teacher
+Objective:
+To design and develop a user-interactive desktop application using JavaFX that demonstrates
+event handling, data binding, scene switching, and file interaction.
+Task Description:
+Project Theme: Student Course Registration System
+Develop a JavaFX desktop application where a student can:
+• Register for available courses
+• View personal profile
+• See registered courses
+• Add or delete course registration
+• Display summary dashboard
+Functional Requirements:
+1. Login Page
+o Simple login form (Use hardcoded credentials or file-based validation)
+o On success, redirect to dashboard
+2. Dashboard
+o Welcome message
+o Navigation to: Profile, Register Course, View Courses, Logout
+3. Student Profile
+o Display student details (Name, Email, Program, Semester)
+o Editable via form
+4. Register Course
+o List of available courses (e.g., Java, DBMS, Python)
+o Checkbox or selection method
+o "Register" button adds it to student’s list
+5. View Registered Courses
+o Show all registered courses in a TableView
+o Option to "Delete" any course
+6. Exit
+o Close the application with a confirmation dialog
+Technical Requirements:
+• Use JavaFX for GUI development
+• Use FXML (optional) or code-based scene setup
+• Use of Scene, Stage, VBox, HBox, GridPane, TableView, ComboBox, Alert, etc.
+• Implement event handling
+• Store data using file I/O
+Report Requirements:
+Your report must include:
+• Introduction to JavaFX and Objective of Project
+• System Requirements & Tools Used
+• Class Diagrams or Flowchart
+• Code Explanation (with screenshots)
+• Features Implemented
+• Challenges Faced
+• Output Screenshots
+• Conclusion
+Bonus Task
+• Add a pie chart or bar graph showing how many courses each student has registered for
+using JavaFX Chart API.
+Submission Deadline:
+Date: 29 July 2025
+No Submission or late submission will be barred from the final examination. 

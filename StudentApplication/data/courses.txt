@@ -1,0 +1,3 @@
+ITS66604,Machine Learning and Parallel Computing,You will learn about machine learning and parallel computing with their practical application.,60,1
+ITS66704,Advanced Programming,This is very hard module. A lot of assesment. Good Luck failing!,60,1
+ITS64304,Theory of Computation,Bla bla,49,1

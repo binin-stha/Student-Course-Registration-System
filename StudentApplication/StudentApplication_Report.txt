@@ -1,0 +1,112 @@
+JavaFX Student Course Registration System - Project Report
+
+1. Introduction to JavaFX and Objective of Project
+
+JavaFX is a powerful GUI toolkit that allows developers to create rich client applications for desktop and embedded systems. It provides a modern, hardware-accelerated graphics pipeline and a comprehensive set of UI controls and APIs for building visually appealing applications.
+
+The objective of this project is to design and develop a user-interactive desktop application using JavaFX that demonstrates event handling, data binding, scene switching, and file interaction. Specifically, we have developed a Student Course Registration System that allows students to manage their course registrations through an intuitive graphical interface.
+
+2. System Requirements & Tools Used
+
+System Requirements:
+- Java Development Kit (JDK) 11 or higher
+- JavaFX SDK
+- At least 4GB RAM
+- 500MB free disk space
+
+Tools Used:
+- IntelliJ IDEA (Development Environment)
+- Maven (Dependency Management)
+- JavaFX (GUI Framework)
+- Scene Builder (for FXML design)
+
+3. Class Diagrams
+
+The application consists of several key classes:
+
+- MainApplication: Entry point of the application
+- HelloApplication: Initializes the JavaFX application
+- User: Base class for user authentication
+- Student: Extends User, contains student-specific information
+- Course: Represents a course with capacity and enrollment tracking
+- DataStorage: Handles file-based data persistence
+- SessionManager: Manages user sessions
+
+Controllers:
+- LoginController: Handles user authentication
+- RegisterController: Manages new user registration
+- AdminController: Provides admin dashboard functionality
+- StudentController: Provides student dashboard functionality
+
+4. Code Explanation
+
+The application follows a Model-View-Controller (MVC) architecture pattern. The UI is defined using FXML files, controllers handle user interactions, and model classes represent the data.
+
+Key components:
+
+Data Storage:
+The application uses file-based storage with separate files for users, students, and courses. The DataStorage class handles reading and writing data to these files, ensuring persistence between application sessions.
+
+User Authentication:
+The login system supports two roles: admin and student. Authentication is performed by checking credentials against the users.txt file.
+
+Admin Dashboard:
+Admin users can manage courses and students through a tabbed interface. They can add/delete courses and register/delete students.
+
+Student Dashboard:
+Students can view and edit their profile, see available courses, and register/drop courses. The dashboard displays both available and registered courses in separate tabs.
+
+Event Handling:
+All user interactions are handled through event listeners attached to UI controls. For example, when a student registers for a course, the event handler updates both the student's record and the course's enrollment count.
+
+5. Features Implemented
+
+The application successfully implements all required features:
+
+- Login Page: Users can log in with their credentials
+- Dashboard: Separate dashboards for admin and student roles
+- Student Profile: Students can view and edit their personal information
+- Course Registration: Students can browse available courses and register for them
+- Course Management: Students can view their registered courses and drop courses
+- Admin Panel: Admins can manage courses and student accounts
+- Data Persistence: All data is stored in files and persists between sessions
+
+Additional features:
+- Email, program, and semester fields for student profiles
+- Course capacity tracking with enrollment limits
+- Real-time updates of available and registered courses
+
+6. Challenges Faced
+
+Several challenges were encountered during development:
+
+- Data Synchronization: Ensuring that course enrollment counts and student registrations remained synchronized required careful handling of file I/O operations.
+
+- UI Updates: Making sure the UI properly refreshed after adding or dropping courses required implementing proper threading techniques using Platform.runLater().
+
+- Data Persistence: Designing a file format that could store complex object relationships while remaining human-readable required careful planning.
+
+- Session Management: Implementing a proper session management system to track the currently logged-in user required creating a singleton SessionManager class.
+
+7. Output Screenshots
+
+(Note: In an actual report, you would include screenshots of the application here)
+
+Screenshots would typically show:
+- Login screen
+- Admin dashboard with course and student management
+- Student dashboard with profile editing
+- Available courses view
+- Registered courses view
+
+8. Conclusion
+
+This project successfully demonstrates the use of JavaFX for developing desktop applications with complex user interactions and data management. The Student Course Registration System showcases important concepts such as:
+
+- Event-driven programming
+- Data binding between UI and model objects
+- Scene switching for navigation
+- File-based data persistence
+- Role-based access control
+
+The application meets all specified requirements and provides a solid foundation that could be extended with additional features. Through this project, we have gained valuable experience in JavaFX development and desktop application design.
